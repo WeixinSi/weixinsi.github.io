@@ -196,13 +196,14 @@
   line-height: 1.55;
 }
 
-.team-group-photo {
+.academic-gallery__group .lab-life-photo {
   display: block;
-  max-width: 32rem;
+  max-width: 600px;
   margin: 1.5rem auto;
   text-align: center;
 
   img { display: block; width: 100%; height: auto; border-radius: 0.4rem; }
+  figcaption { margin-top: 0.6rem; text-align: center; }
 }
 
 .team-section {

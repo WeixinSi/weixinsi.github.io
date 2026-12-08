@@ -6,11 +6,6 @@ author_profile: true
 
 <p class="team-intro">Meet the current and incoming members of our team. Portraits and additional profile details will be updated as confirmed information becomes available.</p>
 
-<figure class="team-group-photo">
-  <img src="{{ '/images/MacLehose%20Trail.jpg' | relative_url }}" alt="Members of the research group posing together on a beach along the MacLehose Trail.">
-  <figcaption>Group outing on the MacLehose Trail, Hong Kong.</figcaption>
-</figure>
-
 {% for group in site.data.team.current_members %}
 <section class="team-section" aria-labelledby="{{ group.id }}">
   <h2 id="{{ group.id }}">{{ group.title }}</h2>
