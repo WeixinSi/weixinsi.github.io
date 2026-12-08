@@ -3,6 +3,7 @@ title: "Gallery"
 permalink: /gallery/
 author_profile: true
 hide_title: true
+gallery_layout: true
 ---
 
 {% include gallery-section.html category="visitors" title="Distinguished Visitors" %}

@@ -16,6 +16,17 @@
   margin: 0 0 2.5rem;
 }
 
+@media (min-width: 1200px) {
+  #main.gallery-page {
+    max-width: 1480px;
+    padding-inline: clamp(2rem, 4vw, 4rem);
+  }
+
+  #main.gallery-page > .page:first-child {
+    max-width: none;
+  }
+}
+
 .academic-gallery__heading {
   margin: 2rem 0 1.25rem;
   text-align: center;
