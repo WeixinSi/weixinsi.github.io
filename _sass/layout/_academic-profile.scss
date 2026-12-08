@@ -151,20 +151,21 @@
   line-height: 1.55;
 }
 
-.academic-gallery__item .lab-life-image {
-  object-position: center 85%;
-}
+.lab-life-pair {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
 
-.academic-gallery__section--lab-life .academic-gallery__item {
-  grid-template-columns: minmax(0, 1fr);
-  gap: 0;
-}
+  img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    object-position: center 75%;
+    margin: 0;
+  }
 
-@media (min-width: 769px) {
-  .academic-gallery__section--lab-life {
-    // Match the photo column in the horizontal cards, including card padding.
-    grid-template-columns: repeat(2, calc(40% + 0.45rem + 1.2px));
-    justify-content: center;
+  figcaption {
+    grid-column: 1 / -1;
+    text-align: center;
   }
 }
 
