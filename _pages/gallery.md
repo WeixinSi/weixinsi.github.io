@@ -13,8 +13,16 @@ hide_title: true
 
 <section class="academic-gallery__group" aria-labelledby="lab-life">
   <h2 id="lab-life" class="academic-gallery__heading">Lab Life</h2>
-  <figure class="academic-gallery__item lab-life-photo">
-    <img src="{{ '/images/MacLehose%20Trail.jpg' | relative_url }}" width="3024" height="3024" alt="Members of the research group posing together on a beach along the MacLehose Trail." loading="lazy">
-    <figcaption>Group outing on the MacLehose Trail, Hong Kong.</figcaption>
-  </figure>
+  <div class="academic-gallery__section">
+    <article class="academic-gallery__item">
+      <figure class="academic-gallery__media">
+        <a href="{{ '/images/MacLehose%20Trail.jpg' | relative_url }}">
+          <img class="lab-life-image" src="{{ '/images/MacLehose%20Trail.jpg' | relative_url }}" alt="Members of the research group posing together on a beach along the MacLehose Trail." loading="lazy">
+        </a>
+      </figure>
+      <div class="academic-gallery__body">
+        <p class="academic-gallery__title">Group outing on the MacLehose Trail, Hong Kong.</p>
+      </div>
+    </article>
+  </div>
 </section>
