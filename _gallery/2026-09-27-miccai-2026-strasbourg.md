@@ -14,6 +14,5 @@ description: >-
 images:
   - image_path: "IMG_8987.jpg"
     url: "IMG_8987.jpg"
-    fit: contain
     alt: "Group photograph of four members of Prof. Weixin Si's research group at MICCAI 2026 in Strasbourg, France."
 ---
