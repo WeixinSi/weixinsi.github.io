@@ -152,7 +152,13 @@
 }
 
 .lab-life-pair {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  // Each photo occupies 2/5 of the space left after the activity card's gap.
+  grid-template-columns: repeat(2, minmax(0, calc(40% - 0.3rem)));
+  justify-content: center;
+
+  @media (max-width: 768px) {
+    grid-template-columns: minmax(0, 1fr);
+  }
 
   img {
     display: block;
