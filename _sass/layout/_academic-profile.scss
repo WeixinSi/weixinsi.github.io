@@ -155,6 +155,19 @@
   object-position: center 85%;
 }
 
+.academic-gallery__section--lab-life .academic-gallery__item {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
+}
+
+@media (min-width: 769px) {
+  .academic-gallery__section--lab-life {
+    // Match the photo column in the horizontal cards, including card padding.
+    grid-template-columns: repeat(2, calc(40% + 0.45rem + 1.2px));
+    justify-content: center;
+  }
+}
+
 .team-section {
   margin: 0 0 1.75rem;
 }

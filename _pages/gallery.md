@@ -13,7 +13,7 @@ hide_title: true
 
 <section class="academic-gallery__group" aria-labelledby="lab-life">
   <h2 id="lab-life" class="academic-gallery__heading">Lab Life</h2>
-  <div class="academic-gallery__section">
+  <div class="academic-gallery__section academic-gallery__section--lab-life">
     <article class="academic-gallery__item">
       <figure class="academic-gallery__media">
         <a href="{{ '/images/MacLehose%20Trail.jpg' | relative_url }}">
